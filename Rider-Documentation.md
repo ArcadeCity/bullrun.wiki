@@ -1,5 +1,3 @@
-# Rider documentation
-
 Most of what the rider does, they do on nostr. Lines 24-56 of rider.html (in [this commit](https://github.com/ArcadeCity/bullrun/commit/ab0ca0bf1912899399f18b2595b2468087580c59), used throughout) are functions for generating a bitcoin private key which is used for nostr communication. Lines 57-102 connect the rider to nostr. Lines 103-148 listen for incoming private messages from nostr drivers and pass their contents to a function called decideMessageTypeAndNextSteps() which is located on lines 900-950. I'll describe what that function does a bit later.
 
 Lines 149-152 log nostr messages of kind 60, which are ride requests. This code snippet isn't something the rider needs to do, I put it in there for debugging purposes early in the project and didn't remove it yet.
